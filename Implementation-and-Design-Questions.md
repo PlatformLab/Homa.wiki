@@ -2,6 +2,7 @@
     * Message oriented vs RPC oriented?
     * Integrated poller or exported poller?
     * Sessions and sockets?
+    * How do handle memory lifetimes of message buffers? Copy contents?
 * How do we provide configuration information?
     * File?
     * Constructor args?
