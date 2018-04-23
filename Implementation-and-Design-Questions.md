@@ -11,3 +11,6 @@
     * Try to modify the interface as we go?
 * Build tools? Make vs CMake vs Other
 * Are the drivers included in the library? [Drivers should be external]
+* Split protocol processing from message assembly
+    * Scheduling packets is a relatively centralized activity, but
+    * Assembling packets into messages can be done in a data parallel manner.
