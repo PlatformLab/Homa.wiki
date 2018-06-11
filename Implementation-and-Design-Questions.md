@@ -14,3 +14,11 @@
 * Split protocol processing from message assembly
     * Scheduling packets is a relatively centralized activity, but
     * Assembling packets into messages can be done in a data parallel manner.
+
+## Use Cases & Issues
+* Async interface
+    * Known request type
+    * Known response type
+    * Response larger than a single packet
+* Sync interface
+    * Non-copied response
